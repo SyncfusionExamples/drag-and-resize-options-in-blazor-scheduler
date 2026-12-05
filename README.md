@@ -13,8 +13,8 @@ A quick start Blazor project that helps you learn the options available with dra
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -27,13 +27,19 @@ A quick start Blazor project that helps you learn the options available with dra
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `DragResizeOptions.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd drag-and-resize-options-in-blazor-scheduler
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
@@ -60,7 +66,7 @@ For comprehensive information about Blazor Scheduler and its features, refer to 
 
 **Example**: https://blazor.syncfusion.com/demos/scheduler/local-data
 
-## Additional Resources
+## Additional resources
 
 * Explore more Blazor scheduler samples and demos at the official Syncfusion website
 * Check out the comprehensive API documentation for advanced customization options
